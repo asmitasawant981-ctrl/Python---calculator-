@@ -18,4 +18,4 @@ def calculator():
     else:
         print("Galat operator")
 
-calculator()
+calculator() 
